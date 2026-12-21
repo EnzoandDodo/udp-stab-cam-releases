@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.12",
-  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.12.apk",
-  "notes": "選 60 fps 時自動挑相機能跑 60 的畫面大小。"
+  "versionCode": 23,
+  "versionName": "1.13",
+  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.13.apk",
+  "notes": "接收端螢幕用最高更新率顯示；掉封包時自動降低位元率，訊號好了再拉回來。兩支手機都要更新。"
 }
