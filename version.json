@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7.3",
+  "versionCode": 12,
+  "versionName": "1.8",
   "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam.apk",
-  "notes": "設定畫面：每個設定主題一個方框，標題、勾選框和滑桿都有各自的顏色。"
+  "notes": "降低延遲：新增漸進刷新（不再每秒一個大 I 幀）和極速模式按鈕（一鍵切成 60 fps、720p、H.264、關閉預看）。"
 }
