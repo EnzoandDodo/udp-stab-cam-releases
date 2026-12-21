@@ -1,0 +1,6 @@
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam.apk",
+  "notes": "新增檢查更新：每次開啟自動檢查，主畫面也有「檢查更新」按鈕。"
+}
