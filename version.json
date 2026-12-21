@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.9",
+  "versionCode": 17,
+  "versionName": "1.9.1",
   "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam.apk",
-  "notes": "設定裡列出這支手機每個解析度最高幾 fps，看得出能不能選 60 fps。"
+  "notes": "發送畫面顯示光學防抖有沒有真的關掉；設定的 fps 列表也會寫出鏡頭有沒有光學防抖。"
 }
