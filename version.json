@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.8.2",
+  "versionCode": 15,
+  "versionName": "1.8.3",
   "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam.apk",
-  "notes": "自動更新：發現新版時在背景下載並直接安裝，飛行中不會更新。這次是測試自動更新的版本。"
+  "notes": "功能和 1.8.2 相同，用來確認更新不再跳出確認。"
 }
