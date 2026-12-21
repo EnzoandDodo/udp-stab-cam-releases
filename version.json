@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.8.3",
+  "versionCode": 16,
+  "versionName": "1.9",
   "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam.apk",
-  "notes": "功能和 1.8.2 相同，用來確認更新不再跳出確認。"
+  "notes": "設定裡列出這支手機每個解析度最高幾 fps，看得出能不能選 60 fps。"
 }
