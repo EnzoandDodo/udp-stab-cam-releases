@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.9.1",
-  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam.apk",
-  "notes": "發送畫面顯示光學防抖有沒有真的關掉；設定的 fps 列表也會寫出鏡頭有沒有光學防抖。"
+  "versionCode": 18,
+  "versionName": "1.9.2",
+  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.9.2.apk",
+  "notes": "設定的 fps 列表列出所有後鏡頭：每顆各解析度最高幾 fps、光學防抖能不能關，並標出 App 用哪一顆。"
 }
