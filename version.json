@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.1",
+  "versionCode": 10,
+  "versionName": "1.7.2",
   "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam.apk",
-  "notes": "檢查更新：每次開啟自動檢查，主畫面也有「檢查更新」按鈕。按「下載更新」會用瀏覽器下載新版安裝檔。"
+  "notes": "設定畫面的按鈕改成網頁風格：圓角、平面、點擊有波紋效果。"
 }
