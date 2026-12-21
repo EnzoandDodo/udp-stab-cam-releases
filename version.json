@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.11",
-  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.11.apk",
-  "notes": "DIS 和網路收發改用 C 原生程式：DIS 計算更快，每幀封包一次送出，接收端組幀和 FEC 補包在 C 裡做。設定裡可以改回 Java。"
+  "versionCode": 22,
+  "versionName": "1.12",
+  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.12.apk",
+  "notes": "選 60 fps 時自動挑相機能跑 60 的畫面大小。"
 }
