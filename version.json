@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.13",
-  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.13.apk",
-  "notes": "接收端螢幕用最高更新率顯示；掉封包時自動降低位元率，訊號好了再拉回來。兩支手機都要更新。"
+  "versionCode": 24,
+  "versionName": "1.14",
+  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.14.apk",
+  "notes": "新增 Wi-Fi Direct 直連，不用路由器，可選 2.4、5 GHz 或指定頻道。"
 }
