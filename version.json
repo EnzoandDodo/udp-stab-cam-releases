@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.10.1",
-  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.10.1.apk",
-  "notes": "主畫面顯示這一版是誰裝的，用來確認之後的更新不會再跳出確認。"
+  "versionCode": 21,
+  "versionName": "1.11",
+  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.11.apk",
+  "notes": "DIS 和網路收發改用 C 原生程式：DIS 計算更快，每幀封包一次送出，接收端組幀和 FEC 補包在 C 裡做。設定裡可以改回 Java。"
 }
