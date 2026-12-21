@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8",
+  "versionCode": 14,
+  "versionName": "1.8.2",
   "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam.apk",
-  "notes": "降低延遲：新增漸進刷新（不再每秒一個大 I 幀）和極速模式按鈕（一鍵切成 60 fps、720p、H.264、關閉預看）。"
+  "notes": "自動更新：發現新版時在背景下載並直接安裝，飛行中不會更新。這次是測試自動更新的版本。"
 }
