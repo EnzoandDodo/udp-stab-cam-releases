@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.15",
-  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.15.apk",
-  "notes": "新增廣播實驗模式：影像用廣播送，Wi-Fi 不重送，可以和一般模式比延遲。"
+  "versionCode": 26,
+  "versionName": "1.16",
+  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.16.apk",
+  "notes": "新增行動網路模式：兩支手機用 4G／5G 也能連線，先打洞直連，不行再經 Cloudflare 轉送，全程加密。需要先部署自己的 Cloudflare Worker。"
 }
