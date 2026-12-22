@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.16",
-  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.16.apk",
-  "notes": "新增行動網路模式：兩支手機用 4G／5G 也能連線，先打洞直連，不行再經 Cloudflare 轉送，全程加密。需要先部署自己的 Cloudflare Worker。"
+  "versionCode": 27,
+  "versionName": "1.17",
+  "apk": "https://github.com/EnzoandDodo/udp-stab-cam-releases/raw/main/UdpStabCam-1.17.apk",
+  "notes": "新增 Wi-Fi Direct＋4G 自動切換：近距離走 Wi-Fi，訊號變差時同時用 4G 送，斷線就改走 4G，恢復後切回。要先部署 Cloudflare Worker。"
 }
